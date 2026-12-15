@@ -1,0 +1,50 @@
+[
+ {
+  "decade": 1940,
+  "games": 945,
+  "favourite_win_rate": 0.666,
+  "brier_score": 0.2108
+ },
+ {
+  "decade": 1950,
+  "games": 3595,
+  "favourite_win_rate": 0.684,
+  "brier_score": 0.2064
+ },
+ {
+  "decade": 1960,
+  "games": 4185,
+  "favourite_win_rate": 0.666,
+  "brier_score": 0.2087
+ },
+ {
+  "decade": 1970,
+  "games": 7997,
+  "favourite_win_rate": 0.675,
+  "brier_score": 0.2099
+ },
+ {
+  "decade": 1980,
+  "games": 10090,
+  "favourite_win_rate": 0.694,
+  "brier_score": 0.1974
+ },
+ {
+  "decade": 1990,
+  "games": 11650,
+  "favourite_win_rate": 0.703,
+  "brier_score": 0.1939
+ },
+ {
+  "decade": 2000,
+  "games": 12905,
+  "favourite_win_rate": 0.666,
+  "brier_score": 0.2086
+ },
+ {
+  "decade": 2010,
+  "games": 7641,
+  "favourite_win_rate": 0.673,
+  "brier_score": 0.2061
+ }
+]

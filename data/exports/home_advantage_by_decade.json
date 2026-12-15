@@ -1,0 +1,50 @@
+[
+ {
+  "decade": 1940,
+  "games": 945,
+  "home_win_pct": 0.608,
+  "avg_home_margin": 2.66
+ },
+ {
+  "decade": 1950,
+  "games": 3595,
+  "home_win_pct": 0.657,
+  "avg_home_margin": 4.26
+ },
+ {
+  "decade": 1960,
+  "games": 4185,
+  "home_win_pct": 0.597,
+  "avg_home_margin": 3.04
+ },
+ {
+  "decade": 1970,
+  "games": 7997,
+  "home_win_pct": 0.638,
+  "avg_home_margin": 4.07
+ },
+ {
+  "decade": 1980,
+  "games": 10090,
+  "home_win_pct": 0.648,
+  "avg_home_margin": 4.51
+ },
+ {
+  "decade": 1990,
+  "games": 11641,
+  "home_win_pct": 0.618,
+  "avg_home_margin": 3.83
+ },
+ {
+  "decade": 2000,
+  "games": 12901,
+  "home_win_pct": 0.608,
+  "avg_home_margin": 3.43
+ },
+ {
+  "decade": 2010,
+  "games": 7635,
+  "home_win_pct": 0.595,
+  "avg_home_margin": 2.88
+ }
+]

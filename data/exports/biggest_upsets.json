@@ -1,0 +1,122 @@
+[
+ {
+  "game_date": "1993-04-24",
+  "season": 1993,
+  "is_playoffs": false,
+  "winner_code": "DAL",
+  "loser_code": "HOU",
+  "winner": "Mavericks",
+  "loser": "Rockets",
+  "winner_pts": 128,
+  "loser_pts": 123,
+  "winner_prob": 0.027
+ },
+ {
+  "game_date": "1993-04-06",
+  "season": 1993,
+  "is_playoffs": false,
+  "winner_code": "DAL",
+  "loser_code": "SEA",
+  "winner": "Mavericks",
+  "loser": "Thunder",
+  "winner_pts": 109,
+  "loser_pts": 107,
+  "winner_prob": 0.028
+ },
+ {
+  "game_date": "1992-03-21",
+  "season": 1992,
+  "is_playoffs": false,
+  "winner_code": "ORL",
+  "loser_code": "CHI",
+  "winner": "Magic",
+  "loser": "Bulls",
+  "winner_pts": 111,
+  "loser_pts": 108,
+  "winner_prob": 0.032
+ },
+ {
+  "game_date": "1990-03-21",
+  "season": 1990,
+  "is_playoffs": false,
+  "winner_code": "CHH",
+  "loser_code": "PHO",
+  "winner": "Pelicans",
+  "loser": "Suns",
+  "winner_pts": 115,
+  "loser_pts": 114,
+  "winner_prob": 0.042
+ },
+ {
+  "game_date": "1972-02-22",
+  "season": 1972,
+  "is_playoffs": false,
+  "winner_code": "DET",
+  "loser_code": "LAL",
+  "winner": "Pistons",
+  "loser": "Lakers",
+  "winner_pts": 135,
+  "loser_pts": 134,
+  "winner_prob": 0.043
+ },
+ {
+  "game_date": "1960-01-01",
+  "season": 1960,
+  "is_playoffs": false,
+  "winner_code": "CIN",
+  "loser_code": "BOS",
+  "winner": "Kings",
+  "loser": "Celtics",
+  "winner_pts": 128,
+  "loser_pts": 115,
+  "winner_prob": 0.051
+ },
+ {
+  "game_date": "2014-04-16",
+  "season": 2014,
+  "is_playoffs": false,
+  "winner_code": "PHI",
+  "loser_code": "MIA",
+  "winner": "Sixers",
+  "loser": "Heat",
+  "winner_pts": 100,
+  "loser_pts": 87,
+  "winner_prob": 0.052
+ },
+ {
+  "game_date": "1994-12-01",
+  "season": 1995,
+  "is_playoffs": false,
+  "winner_code": "MIN",
+  "loser_code": "UTA",
+  "winner": "Timberwolves",
+  "loser": "Jazz",
+  "winner_pts": 96,
+  "loser_pts": 94,
+  "winner_prob": 0.054
+ },
+ {
+  "game_date": "1998-02-13",
+  "season": 1998,
+  "is_playoffs": false,
+  "winner_code": "DAL",
+  "loser_code": "IND",
+  "winner": "Mavericks",
+  "loser": "Pacers",
+  "winner_pts": 85,
+  "loser_pts": 82,
+  "winner_prob": 0.054
+ },
+ {
+  "game_date": "2002-02-06",
+  "season": 2002,
+  "is_playoffs": false,
+  "winner_code": "CHI",
+  "loser_code": "LAL",
+  "winner": "Bulls",
+  "loser": "Lakers",
+  "winner_pts": 97,
+  "loser_pts": 89,
+  "winner_prob": 0.055
+ }
+]

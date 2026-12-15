@@ -1,0 +1,32 @@
+{
+  "raw_rows": 126314,
+  "games": 63157,
+  "first_game": "1946-11-01",
+  "last_game": "2015-06-16",
+  "franchises": 53,
+  "quality_checks": {
+    "no_null_keys": 0,
+    "two_rows_per_game": 0,
+    "one_original_per_game": 0,
+    "mirror_rows_agree": 0,
+    "points_non_negative": 0,
+    "result_matches_score": 0,
+    "forecast_is_probability": 0,
+    "elo_in_sane_range": 0,
+    "location_is_known": 0,
+    "date_parses": 0
+  },
+  "models": [
+    "staging/01_stg_games.sql",
+    "staging/02_core.sql",
+    "marts/01_marts.sql"
+  ],
+  "mart_rows": {
+    "home_advantage_by_decade": 8,
+    "forecast_quality_by_decade": 8,
+    "scoring_by_season": 69,
+    "biggest_upsets": 10,
+    "team_season": 1487
+  },
+  "seconds": 2.28
+}
