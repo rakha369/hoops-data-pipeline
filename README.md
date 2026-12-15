@@ -4,8 +4,8 @@ An end-to-end batch data pipeline that turns 69 seasons of professional basketba
 (**126,314 raw rows → 63,157 games, 1946–2015**) into a validated DuckDB warehouse and
 analytics marts, with a data-quality gate that blocks bad data before it reaches anyone.
 
-Built by **Ammar Yasser Rakha**, Data Engineer. Live write-up and charts:
-<https://rakha369.github.io/projects/hoops-data/>
+Built by **Ammar Yasser Rakha**, Data Engineer, as the data backbone behind RakTech Sports' basketball analysis. Live write-up and charts:
+<https://rakha369.github.io/projects/raktech-sports/#data>
 
 ## Architecture
 
